@@ -1,0 +1,7 @@
+.env
+/node_modules
+/assets/feed/*
+/assets/pat/*
+/assets/hug/*
+/data
+/data/*
